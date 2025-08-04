@@ -1,0 +1,138 @@
+# NASDAQ Halalyzer - Git Ignore Configuration
+
+# Environment Variables and Configuration
+.env
+.env.local
+.env.production
+.env.staging
+config.ini
+settings.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Logs and Debugging
+*.log
+logs/
+debug.log
+error.log
+app.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+database.db
+local.db
+
+# Data Files (consider what you want to track)
+data/raw/
+data/temp/
+data/cache/
+*.csv
+*.json
+*.xlsx
+*.xls
+temp_*
+cache_*
+
+# Scraped Content and Downloads
+downloads/
+scraped_data/
+html_cache/
+*.html
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Documentation builds
+docs/_build/
+docs/build/
+.readthedocs.yml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*~
+
+# Compiled files
+*.pyc
+*.pyo
+*.pyd
+*.class
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Project specific
+output/
+results/
+reports/
+screenshots/

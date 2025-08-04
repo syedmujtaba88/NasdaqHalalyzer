@@ -1,0 +1,79 @@
+# NasdaqHalalyzer - Minimal Core Dependencies
+# ==================================================================
+# Essential packages for NASDAQ API calls and PostgreSQL storage
+# ==================================================================
+
+# Database connectivity
+psycopg2-binary==2.9.9        # PostgreSQL adapter for Python
+
+# HTTP requests and API handling
+requests==2.31.0              # HTTP library for API calls
+
+# Configuration and environment
+python-dotenv==1.0.0         # Load environment variables from .env file
+
+# Date and time handling
+python-dateutil==2.8.2       # Extensions to the standard datetime module
+
+# SEC Filing Processing (minimum required)
+beautifulsoup4==4.12.2       # HTML parsing for SEC filings
+lxml>=5.1.0                  # XML/HTML parser backend (Python 3.13 compatible)
+pandas>=2.2.0                # Data manipulation for financial tables (Python 3.13 compatible)
+
+# ==================================================================
+# OPTIONAL DEPENDENCIES (commented for future use)
+# ==================================================================
+
+# # Advanced database ORM
+# sqlalchemy==2.0.23            # SQL toolkit and ORM
+
+# # Additional HTML/SEC parsing (optional enhancements)
+# html5lib==1.1                # Alternative HTML parser
+# selenium==4.15.0             # Browser automation for JavaScript-heavy pages
+# openpyxl==3.1.2             # Excel file support for financial data
+# pdfplumber==0.9.0           # PDF parsing for SEC documents
+
+# # Data processing and analysis
+# pandas==2.1.4                # Data manipulation and analysis (REQUIRED for SEC parsing above)
+# numpy==1.26.2                # Numerical computing
+# scipy==1.11.4                # Scientific computing
+
+# # JSON and data validation
+# pydantic==2.5.2              # Data validation using Python type hints
+# orjson==3.9.10               # Fast JSON library
+
+# # Additional configuration
+# pyyaml==6.0.1                # YAML parser and emitter
+# pytz==2023.3                 # World timezone definitions
+
+# # Logging and monitoring
+# structlog==23.2.0            # Structured logging
+# colorama==0.4.6             # Colored terminal text
+
+# # Development and testing
+# pytest==7.4.3               # Testing framework
+# pytest-asyncio==0.21.1      # Pytest support for asyncio
+# black==23.11.0              # Code formatter
+# flake8==6.1.0               # Linting tool
+# mypy==1.7.1                 # Static type checker
+
+# # Data visualization
+# matplotlib==3.8.2           # Plotting library
+# seaborn==0.13.0             # Statistical data visualization
+# plotly==5.17.0              # Interactive plotting library
+
+# # Jupyter notebook support
+# jupyter==1.0.0              # Jupyter notebook
+# ipykernel==6.26.0           # IPython kernel for Jupyter
+
+# # Performance and utilities
+# tqdm==4.66.1                # Progress bars
+# rich==13.7.0                # Rich text and beautiful formatting
+# click==8.1.7                # Command line interface creation kit
+
+# # Financial data analysis
+# yfinance==0.2.18            # Yahoo Finance API wrapper (for comparison)
+# alpha-vantage==2.3.1        # Alpha Vantage API wrapper (for comparison)
+
+# # Security
+# cryptography==41.0.8        # Cryptographic library
